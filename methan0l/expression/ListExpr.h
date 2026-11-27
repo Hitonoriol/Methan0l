@@ -3,7 +3,7 @@
 
 #include <ch3oh/parser/expression/Expression.h>
 
-#include <methan0l/type.h>
+#include <ch3oh/type.h>
 
 namespace mtl
 {

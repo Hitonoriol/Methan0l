@@ -1,7 +1,7 @@
 #ifndef EXPRESSIONUTILS_H
 #define EXPRESSIONUTILS_H
 
-#include <methan0l/type.h>
+#include <ch3oh/type.h>
 #include <ch3oh/parser/expression/Expression.h>
 
 namespace mtl

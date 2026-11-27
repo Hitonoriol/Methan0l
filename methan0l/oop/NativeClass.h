@@ -1,7 +1,7 @@
 #ifndef SRC_STRUCTURE_OBJECT_NATIVECLASS_H_
 #define SRC_STRUCTURE_OBJECT_NATIVECLASS_H_
 
-#include <methan0l/util/string.h>
+#include <ch3oh/util/string.h>
 #include <methan0l/lang/util/class_binder.h>
 
 namespace mtl

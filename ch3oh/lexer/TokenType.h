@@ -1,7 +1,7 @@
 #ifndef SRC_LEXER_TOKTYPE_H_
 #define SRC_LEXER_TOKTYPE_H_
 
-#include <methan0l/type.h>
+#include <ch3oh/type.h>
 
 namespace mtl
 {

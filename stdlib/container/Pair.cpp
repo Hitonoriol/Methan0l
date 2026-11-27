@@ -3,12 +3,12 @@
 #include <iostream>
 #include <utility>
 
-#include <methan0l/type.h>
+#include <ch3oh/type.h>
 #include <methan0l/util/cast.h>
-#include <methan0l/util/io.h>
+#include <ch3oh/util/io.h>
 #include <methan0l/oop/Object.h>
 #include <methan0l/lang/util/class_binder.h>
-#include <methan0l/lang/util/debug.h>
+#include <ch3oh/util/debug.h>
 #include <methan0l/CoreLibrary.h>
 
 namespace mtl

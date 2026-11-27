@@ -4,8 +4,8 @@
 #include <string>
 #include <unordered_map>
 
-#include <methan0l/util/memory.h>
-#include <methan0l/type.h>
+#include <ch3oh/util/memory.h>
+#include <ch3oh/type.h>
 
 namespace mtl
 {

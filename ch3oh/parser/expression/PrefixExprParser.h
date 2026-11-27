@@ -4,8 +4,8 @@
 #include "ExprParser.h"
 #include "PrefixExpr.h"
 
-#include <methan0l/type.h>
-#include <methan0l/expression/parser/precedence.h>
+#include <ch3oh/type.h>
+#include <ch3oh/parser/expression/Precedence.h>
 
 namespace mtl
 {

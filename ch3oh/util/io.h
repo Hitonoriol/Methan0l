@@ -4,13 +4,13 @@
 #include <sstream>
 #include <string>
 
-#include <methan0l/export.h>
+#include <ch3oh/export.h>
 
 namespace mtl
 {
 
-extern METHAN0L_API std::ostream &out;
-extern METHAN0L_API std::istream &in;
+extern CH3OH_API std::ostream &out;
+extern CH3OH_API std::istream &in;
 
 std::string read_file(const std::string &name);
 std::string read_file(std::istream &file);

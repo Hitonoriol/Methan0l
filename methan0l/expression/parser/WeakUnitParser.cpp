@@ -1,6 +1,6 @@
 #include "WeakUnitParser.h"
 
-#include <methan0l/type.h>
+#include <ch3oh/type.h>
 #include <ch3oh/parser/Parser.h>
 #include <methan0l/expression/UnitExpr.h>
 #include <methan0l/interpreter/Interpreter.h>

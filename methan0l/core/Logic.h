@@ -1,7 +1,7 @@
 #ifndef SRC_LANG_CORE_LOGIC_H_
 #define SRC_LANG_CORE_LOGIC_H_
 
-#include <methan0l/type.h>
+#include <ch3oh/type.h>
 
 namespace mtl::core
 {

@@ -12,9 +12,9 @@
 #include <cli/Runner.h>
 #include <methan0l/expression/IdentifierExpr.h>
 #include <methan0l/structure/Unit.h>
-#include <methan0l/util/memory.h>
+#include <ch3oh/util/memory.h>
 #include <methan0l/version.h>
-#include <methan0l/util/memory.h>
+#include <ch3oh/util/memory.h>
 #include <methan0l/lang/util/class_binder.h>
 #include <methan0l/lang/Methan0lParser.h>
 

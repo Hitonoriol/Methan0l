@@ -4,7 +4,7 @@
 #include <unordered_map>
 
 #include <methan0l/structure/TypeID.h>
-#include <methan0l/type.h>
+#include <ch3oh/type.h>
 #include <methan0l/export.h>
 
 namespace mtl

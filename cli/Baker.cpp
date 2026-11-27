@@ -5,8 +5,8 @@
 #include <filesystem>
 #include <format>
 
-#include <methan0l/type.h>
-#include <methan0l/util/io.h>
+#include <ch3oh/type.h>
+#include <ch3oh/util/io.h>
 #include <methan0l/util/system.h>
 #include <methan0l/core/File.h>
 #include <methan0l/interpreter/Interpreter.h>

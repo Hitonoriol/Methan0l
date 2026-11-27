@@ -15,7 +15,7 @@
 #include <methan0l/export.h>
 #include <methan0l/except/except.h>
 #include <methan0l/oop/Object.h>
-#include <methan0l/util/meta/type_traits.h>
+#include <ch3oh/util/meta/type_traits.h>
 #include <methan0l/util/cast.h>
 #include <methan0l/core/DataType.h>
 

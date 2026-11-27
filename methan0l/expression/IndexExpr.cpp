@@ -3,7 +3,7 @@
 #include <iostream>
 #include <type_traits>
 
-#include <methan0l/util/meta/type_traits.h>
+#include <ch3oh/util/meta/type_traits.h>
 #include <methan0l/core/Data.h>
 #include <methan0l/expression/RangeExpr.h>
 #include <ch3oh/parser/expression/PrefixExpr.h>

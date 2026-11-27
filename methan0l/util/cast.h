@@ -1,9 +1,9 @@
 #ifndef SRC_UTIL_CAST_H_
 #define SRC_UTIL_CAST_H_
 
-#include "memory.h"
-#include "string.h"
-#include "meta/type_traits.h"
+#include <ch3oh/util/memory.h>
+#include <ch3oh/util/string.h>
+#include <ch3oh/util/meta/type_traits.h>
 #include "meta/variant_traits.h"
 
 #include <memory>

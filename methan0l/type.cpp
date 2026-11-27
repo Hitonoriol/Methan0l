@@ -1,4 +1,4 @@
-#include "type.h"
+#include <ch3oh/type.h>
 
 #include <ch3oh/parser/expression/Expression.h>
 #include <methan0l/structure/Value.h>

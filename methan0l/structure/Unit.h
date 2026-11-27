@@ -1,7 +1,7 @@
 #ifndef SRC_STRUCTURE_UNIT_H_
 #define SRC_STRUCTURE_UNIT_H_
 
-#include <methan0l/type.h>
+#include <ch3oh/type.h>
 #include <methan0l/structure/DataTable.h>
 
 namespace mtl

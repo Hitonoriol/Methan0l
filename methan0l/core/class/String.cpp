@@ -1,7 +1,7 @@
 #include "String.h"
 
 #include <methan0l/util/StringFormatter.h>
-#include <methan0l/util/string.h>
+#include <ch3oh/util/string.h>
 #include <methan0l/CoreLibrary.h>
 
 namespace mtl

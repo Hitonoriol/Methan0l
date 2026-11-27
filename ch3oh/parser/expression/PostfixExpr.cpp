@@ -2,9 +2,7 @@
 
 #include <iostream>
 
-#include <methan0l/interpreter/Interpreter.h>
 #include <ch3oh/lexer/Token.h>
-#include <methan0l/expression/LiteralExpr.h>
 
 namespace mtl
 {

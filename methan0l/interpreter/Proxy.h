@@ -1,6 +1,6 @@
 #ifndef PROXY_H
 #define PROXY_H
-#include <methan0l/type.h>
+#include <ch3oh/type.h>
 #include <methan0l/util/proxy.h>
 
 namespace mtl 

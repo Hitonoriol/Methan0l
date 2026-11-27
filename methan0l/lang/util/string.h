@@ -1,7 +1,7 @@
 #ifndef LANG_UTIL_STRING_H_
 #define LANG_UTIL_STRING_H_
 
-#include <methan0l/type.h>
+#include <ch3oh/type.h>
 
 #include <string>
 

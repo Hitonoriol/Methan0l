@@ -5,7 +5,7 @@
 
 #include <string>
 
-#include <methan0l/type.h>
+#include <ch3oh/type.h>
 
 namespace mtl
 {

@@ -15,7 +15,7 @@
 #include <methan0l/core/EvaluatingIterator.h>
 
 #include <methan0l/util/Heap.h>
-#include <methan0l/util/meta/function_traits.h>
+#include <ch3oh/util/meta/function_traits.h>
 #include <methan0l/util/cast.h>
 #include <methan0l/util/util.h>
 #include <methan0l/lang/util/containers.h>

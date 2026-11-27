@@ -3,11 +3,11 @@
 
 #include <iostream>
 
-#include <methan0l/type.h>
+#include <ch3oh/type.h>
 #include <ch3oh/lexer/Token.h>
-#include <methan0l/util/memory.h>
-#include <methan0l/util/string.h>
-#include <methan0l/lang/util/debug.h>
+#include <ch3oh/util/memory.h>
+#include <ch3oh/util/string.h>
+#include <ch3oh/util/debug.h>
 
 /* Type returned by `Expression::evaluate()`. */
 #ifndef CH3OH_EVAL_RESULT

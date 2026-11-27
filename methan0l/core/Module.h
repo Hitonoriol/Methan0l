@@ -3,7 +3,7 @@
 
 #include <boost/dll.hpp>
 
-#include <methan0l/type.h>
+#include <ch3oh/type.h>
 #include <methan0l/export.h>
 
 /* `boost::dll::import` was renamed to `boost::dll::import_symbol`

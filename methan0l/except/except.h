@@ -3,7 +3,7 @@
 
 #include <stdexcept>
 
-#include <methan0l/type.h>
+#include <ch3oh/type.h>
 #include <methan0l/core/DataType.h>
 
 #define UNIMPLEMENTED { throw mtl::IllegalOperationException(); }

@@ -4,10 +4,6 @@
 #include <iostream>
 #include <sstream>
 
-#include <methan0l/type.h>
-#include <methan0l/util/util.h>
-#include <methan0l/util/array.h>
-
 namespace mtl
 {
 

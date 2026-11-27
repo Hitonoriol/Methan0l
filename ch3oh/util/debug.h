@@ -1,7 +1,7 @@
 #ifndef SRC_UTIL_DEBUG_H_
 #define SRC_UTIL_DEBUG_H_
 
-#include <methan0l/util/io.h>
+#include <ch3oh/util/io.h>
 
 #define JOIN(...) __VA_ARGS__
 

@@ -13,7 +13,7 @@
 #include "expression/InfixParser.h"
 #include "expression/PrefixExprParser.h"
 
-#include <methan0l/type.h>
+#include <ch3oh/type.h>
 #include <ch3oh/lexer/Lexer.h>
 #include <ch3oh/lexer/Token.h>
 

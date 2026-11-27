@@ -1,6 +1,7 @@
 #include "ConstParser.h"
 
 #include <ch3oh/parser/Parser.h>
+#include <methan0l/expression/LiteralExpr.h>
 #include <methan0l/lang/Methan0lParser.h>
 
 namespace mtl

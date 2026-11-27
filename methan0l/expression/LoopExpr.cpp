@@ -5,7 +5,7 @@
 #include <string>
 
 #include <methan0l/util/util.h>
-#include <methan0l/util/meta/type_traits.h>
+#include <ch3oh/util/meta/type_traits.h>
 #include <methan0l/expression/IdentifierExpr.h>
 #include <methan0l/expression/UnitExpr.h>
 #include <methan0l/structure/DataTable.h>

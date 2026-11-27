@@ -5,6 +5,7 @@
 
 #include <methan0l/expression/parser/UnitParser.h>
 #include <methan0l/expression/ConditionalExpr.h>
+#include <methan0l/expression/LiteralExpr.h>
 
 namespace mtl
 {

@@ -6,7 +6,7 @@
 
 #include <methan0l/oop/NativeClass.h>
 #include <methan0l/structure/Wrapper.h>
-#include <methan0l/util/string.h>
+#include <ch3oh/util/string.h>
 
 namespace mtl
 {

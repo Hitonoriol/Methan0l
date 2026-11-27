@@ -5,8 +5,7 @@
 #include <string>
 
 #include <ch3oh/lexer/Token.h>
-#include <methan0l/util/util.h>
-#include <methan0l/util/string.h>
+#include <ch3oh/util/string.h>
 
 namespace mtl
 {

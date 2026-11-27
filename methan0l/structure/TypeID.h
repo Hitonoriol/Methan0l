@@ -4,9 +4,9 @@
 #include <typeinfo>
 #include <string_view>
 
-#include <methan0l/type.h>
+#include <ch3oh/type.h>
 #include <methan0l/export.h>
-#include <methan0l/util/meta/type_traits.h>
+#include <ch3oh/util/meta/type_traits.h>
 
 namespace mtl
 {
